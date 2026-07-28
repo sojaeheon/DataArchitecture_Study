@@ -34,6 +34,8 @@
 | --- | --- | --- |
 | 01 | 신뢰성, 확장성, 유지보수성 | [노트 보기](./01-reliable-scalable-maintainable/README.md) |
 | 02 | 데이터 모델과 쿼리 언어 | [노트 보기](./02-data-models-and-query-languages/README.md) |
+| 03 | 온라인 트랜잭션 처리(OLTP) | [노트 보기](./03-online-transaction-processing/README.md) |
+| 04 | 온라인 분석 처리(OLAP) | [노트 보기](./04-online-analytical-processing/README.md) |
 
 ## 🎯 학습 목표
 
