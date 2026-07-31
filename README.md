@@ -36,6 +36,9 @@
 | 02 | 데이터 모델과 쿼리 언어 | [노트 보기](./02-data-models-and-query-languages/README.md) |
 | 03 | 온라인 트랜잭션 처리(OLTP) | [노트 보기](./03-online-transaction-processing/README.md) |
 | 04 | 온라인 분석 처리(OLAP) | [노트 보기](./04-online-analytical-processing/README.md) |
+| 05 | 인코딩과 스키마 진화 | [노트 보기](./05-encoding-and-evolution/README.md) |
+| 06 | 인코딩 활용 사례 | [노트 보기](./06-encoding-use-cases/README.md) |
+| 07 | 데이터 파티셔닝 | [노트 보기](./07-partitioning/README.md) |
 
 ## 🎯 학습 목표
 
