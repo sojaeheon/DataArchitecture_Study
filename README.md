@@ -39,6 +39,9 @@
 | 05 | 인코딩과 스키마 진화 | [노트 보기](./05-encoding-and-evolution/README.md) |
 | 06 | 인코딩 활용 사례 | [노트 보기](./06-encoding-use-cases/README.md) |
 | 07 | 데이터 파티셔닝 | [노트 보기](./07-partitioning/README.md) |
+| 08 | 단일 리더 데이터 복제 | [노트 보기](./08-single-leader-replication/README.md) |
+| 09 | 다중 리더와 리더리스 복제 | [노트 보기](./09-multi-leader-and-leaderless-replication/README.md) |
+| 10 | 분산 시스템의 실패와 시간 | [노트 보기](./10-distributed-system-troubles/README.md) |
 
 ## 🎯 학습 목표
 
